@@ -137,7 +137,7 @@ function noAdjacentOnes(n: number): string[] {
 console.log(noAdjacentOnes(3).join(' ')); // 000 001 010 100 101
 ```
 
-Le stringhe non si possono modificare, quindi `current + '0'` è già un valore nuovo: non c'è niente da annullare. Con un array serviranno `push` e `pop`.
+Le stringhe non si possono modificare, quindi `current + '0'` è già un valore nuovo: non c'è niente da annullare. Con un array servirebbero `push` e `pop`.
 
 **Come riconoscerlo:** "elenca tutti i…" con una regola sui vicini. Costruisci un carattere alla volta e controlla la regola prima di aggiungerlo. **Complessità:** al massimo O(2ⁿ · n) in tempo; profondità O(n).
 
