@@ -17,7 +17,7 @@ Il codice degli esempi è in inglese, come nella maggior parte dei progetti real
 |---|---|
 | **Basi** | [Notazione Big-O](lessons/basics/big-o/), [Ricorsione e divide et impera](lessons/basics/recursion/) |
 | **Strutture dati** | [Array e stringhe](lessons/data-structures/arrays-and-strings/), [Hash map e set](lessons/data-structures/hash-maps-and-sets/), [Stack e code](lessons/data-structures/stacks-and-queues/), [Liste concatenate](lessons/data-structures/linked-lists/), [Alberi](lessons/data-structures/trees/), [Heap](lessons/data-structures/heaps/), [Grafi](lessons/data-structures/graphs/) |
-| **Schemi risolutivi** | [Two pointers](lessons/patterns/two-pointers/), Sliding window, Ricerca binaria, BFS e DFS, Backtracking, Greedy, Programmazione dinamica (1D e 2D) |
+| **Schemi risolutivi** | [Two pointers](lessons/patterns/two-pointers/), [Sliding window](lessons/patterns/sliding-window/), Ricerca binaria, BFS e DFS, Backtracking, Greedy, Programmazione dinamica (1D e 2D) |
 | **Colloquio** | Come affrontare un problema |
 
 Le lezioni senza link sono ancora in preparazione.
