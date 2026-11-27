@@ -117,7 +117,7 @@ function fib(n: number): number {
 console.log(fib(20), fibCalls); // 6765 21891
 ```
 
-Per calcolare il 20° numero di Fibonacci fa 21.891 chiamate, perché calcola gli stessi valori più e più volte. Le chiamate circa raddoppiano a ogni passo di `n`: O(2ⁿ). Ricordare i risultati già calcolati la porta a O(n): è la programmazione dinamica, che ha una lezione tutta sua.
+Per calcolare il 20° numero di Fibonacci fa 21.891 chiamate, perché calcola gli stessi valori più e più volte. Le chiamate circa raddoppiano a ogni passo di `n`: O(2ⁿ). Ricordare i risultati già calcolati la porta a O(n): è la [programmazione dinamica](../../patterns/dynamic-programming-1d/).
 
 ## Errori comuni
 

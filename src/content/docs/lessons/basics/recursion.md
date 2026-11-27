@@ -117,7 +117,7 @@ function fib(n: number): number {
 console.log(fib(20), fibCalls); // 6765 21891
 ```
 
-To compute the 20th Fibonacci number, it makes 21,891 calls, because it computes the same values over and over. The calls roughly double for each step of `n`: O(2ⁿ). Remembering the results already computed brings it down to O(n): that is dynamic programming, in its own lesson.
+To compute the 20th Fibonacci number, it makes 21,891 calls, because it computes the same values over and over. The calls roughly double for each step of `n`: O(2ⁿ). Remembering the results already computed brings it down to O(n): that is [dynamic programming](../../patterns/dynamic-programming-1d/).
 
 ## Common mistakes
 
