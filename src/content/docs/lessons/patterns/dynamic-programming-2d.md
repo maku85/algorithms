@@ -1,6 +1,6 @@
 ---
 title: Dynamic programming 2D
-description: When the state needs two numbers, a table of rows and columns: paths on grids, comparing two strings, the knapsack.
+description: When the state needs two numbers, a table of rows and columns (paths on grids, comparing two strings, the knapsack).
 sidebar:
   order: 8
 ---

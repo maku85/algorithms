@@ -1,6 +1,6 @@
 ---
 title: Programmazione dinamica 2D
-description: Quando lo stato ha bisogno di due numeri, una tabella di righe e colonne: percorsi su griglie, confronto tra due stringhe, lo zaino.
+description: Quando lo stato ha bisogno di due numeri, una tabella di righe e colonne (percorsi su griglie, confronto tra due stringhe, lo zaino).
 sidebar:
   order: 8
 ---
