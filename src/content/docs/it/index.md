@@ -1,0 +1,25 @@
+---
+title: Algoritmi
+description: Strutture dati e algoritmi per principianti, con un occhio ai colloqui tecnici.
+---
+
+Queste lezioni insegnano le strutture dati e gli schemi risolutivi che tornano di continuo, nel codice vero e nei colloqui tecnici. Ogni lezione spiega un'idea, la mostra in poche righe di TypeScript e finisce con degli esercizi: per ognuno, come riconoscere lo schema e la complessità della soluzione.
+
+**A chi è rivolto:** a chi sa scrivere TypeScript o JavaScript di base (funzioni, array, oggetti, cicli). Se i tipi sono una novità, comincia dalle lezioni di [TypeScript](https://maku85.github.io/typescript/it/).
+
+**Come eseguire gli esempi:** `node file.ts` con Node 22.18 o successivo.
+
+**Una regola per il codice vero:** la libreria standard (`Map`, `Set`, `sort`) è quasi sempre la scelta giusta. Qui scriviamo le cose a mano per capire quanto costano e per riconoscerle dentro un problema.
+
+Il codice degli esempi è in inglese, come nella maggior parte dei progetti reali: le spiegazioni sono in italiano.
+
+| Gruppo | Lezioni |
+|---|---|
+| **Basi** | [Notazione Big-O](lessons/basics/big-o/), Ricorsione e divide et impera |
+| **Strutture dati** | Array e stringhe, Hash map e set, Stack e code, Liste concatenate, Alberi, Heap, Grafi |
+| **Schemi risolutivi** | Two pointers, Sliding window, Ricerca binaria, BFS e DFS, Backtracking, Greedy, Programmazione dinamica (1D e 2D) |
+| **Colloquio** | Come affrontare un problema |
+
+Le lezioni senza link sono ancora in preparazione.
+
+Comincia da [Notazione Big-O](lessons/basics/big-o/).

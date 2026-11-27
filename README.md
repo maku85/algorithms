@@ -1,21 +1,10 @@
-# Topic template
+# Algorithms
 
-Template for a new topic in the series. On GitHub: **Use this template → Create a new repository** (do not fork).
+Lessons on data structures and algorithms, with an eye on coding interviews. Part of the lessons series.
 
-## After creating it
+`npm install && npm run dev` to preview locally.
 
-1. In `astro.config.mjs` and `package.json`: replace `TOPIC-NAME` and the title.
-2. `npm install`, then commit `package-lock.json` (the deploy needs it).
-3. On GitHub: **Settings → Pages → Source: GitHub Actions**.
-4. Write lessons in `src/content/docs/lessons/`, starting from `LESSON-TEMPLATE.md`.
+English lives in `src/content/docs/`, Italian in `src/content/docs/it/` with the same file names.
+When you change a lesson, change both: code blocks must stay identical.
 
-`npm run dev` to preview the site locally.
-
-## Adding Italian
-
-1. Put the translations in `src/content/docs/it/`, with the **same file names** as the English ones
-   (`lessons/strategy.md` → `it/lessons/strategy.md`).
-2. In `astro.config.mjs` set `it: true`.
-
-English pages keep their URLs; Italian ones live under `/it/`. A page not yet translated
-shows the English version with a notice, so you can translate gradually.
+Exercises are written in our own words and data: never copy problem statements from other sites.

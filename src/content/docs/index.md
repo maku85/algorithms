@@ -1,8 +1,23 @@
 ---
-title: Topic title
-description: What this topic covers, in one line.
+title: Algorithms
+description: Data structures and algorithms for beginners, with an eye on coding interviews.
 ---
 
-Short introduction: who it is for, what you need to know first, how it is organized.
+These lessons teach the data structures and problem-solving patterns that come up again and again, in real code and in coding interviews. Each lesson explains one idea, shows it in short TypeScript, and ends with exercises: for each one, how to recognize the pattern and the complexity of the solution.
 
-Start from the first lesson in the sidebar.
+**Who it is for:** people who can write basic TypeScript or JavaScript (functions, arrays, objects, loops). If types are new to you, the [TypeScript](https://maku85.github.io/typescript/) lessons come first.
+
+**How to run the examples:** `node file.ts` with Node 22.18 or later.
+
+**A rule for real code:** the standard library (`Map`, `Set`, `sort`) is almost always the right choice. Here we write things by hand to understand their cost and to recognize them in a problem.
+
+| Group | Lessons |
+|---|---|
+| **Basics** | [Big-O notation](lessons/basics/big-o/), Recursion and divide and conquer |
+| **Data structures** | Arrays and strings, Hash maps and sets, Stacks and queues, Linked lists, Trees, Heaps, Graphs |
+| **Patterns** | Two pointers, Sliding window, Binary search, BFS and DFS, Backtracking, Greedy, Dynamic programming (1D and 2D) |
+| **Interview** | How to approach a problem |
+
+Lessons without a link are still being written.
+
+Start with [Big-O notation](lessons/basics/big-o/).

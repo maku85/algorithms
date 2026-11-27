@@ -23,7 +23,12 @@ Two or three lines: the concrete problem this concept solves.
 
 - Mistake: why it happens and how to avoid it.
 
-## Exercise
+## Exercises
+
+<!-- 2–3 exercises, easy → medium. Every solution says how to recognize the pattern and its complexity.
+All ts blocks of a lesson run as ONE file: names must not clash between examples and solutions. -->
+
+### 1. Exercise name (easy)
 
 Exercise text.
 
@@ -33,6 +38,23 @@ Exercise text.
 ```ts
 // solution
 ```
+
+**How to recognize it:** the clue in the text. **Complexity:** O(?) time, O(?) space.
+
+</details>
+
+### 2. Exercise name (medium)
+
+Exercise text.
+
+<details>
+<summary>Solution</summary>
+
+```ts
+// solution
+```
+
+**How to recognize it:** the clue in the text. **Complexity:** O(?) time, O(?) space.
 
 </details>
 

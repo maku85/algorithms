@@ -4,8 +4,8 @@ import lessons from 'lessons-theme';
 
 // The only lines to change for a new topic.
 const USER = 'maku85';
-const REPO = 'TOPIC-NAME';
-const TITLE = 'Topic title';
+const REPO = 'algorithms';
+const TITLE = 'Algorithms';
 
 export default defineConfig({
   site: `https://${USER}.github.io`,
@@ -14,13 +14,12 @@ export default defineConfig({
     starlight({
       title: TITLE,
       // it: true enables the Italian version under /it/ (see README).
-      plugins: [lessons({ repo: `https://github.com/${USER}/${REPO}`, it: false })],
+      plugins: [lessons({ repo: `https://github.com/${USER}/${REPO}`, it: true })],
       sidebar: [
-        {
-          label: 'Lessons',
-          translations: { it: 'Lezioni' },
-          items: [{ autogenerate: { directory: 'lessons' } }],
-        },
+        { label: 'Basics', translations: { it: 'Basi' }, items: [{ autogenerate: { directory: 'lessons/basics' } }] },
+        { label: 'Data structures', translations: { it: 'Strutture dati' }, items: [{ autogenerate: { directory: 'lessons/data-structures' } }] },
+        { label: 'Patterns', translations: { it: 'Schemi risolutivi' }, items: [{ autogenerate: { directory: 'lessons/patterns' } }] },
+        { label: 'Interview', translations: { it: 'Colloquio' }, items: [{ autogenerate: { directory: 'lessons/interview' } }] },
       ],
     }),
   ],
