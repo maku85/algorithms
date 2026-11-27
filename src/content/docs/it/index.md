@@ -15,7 +15,7 @@ Il codice degli esempi è in inglese, come nella maggior parte dei progetti real
 
 | Gruppo | Lezioni |
 |---|---|
-| **Basi** | [Notazione Big-O](lessons/basics/big-o/), Ricorsione e divide et impera |
+| **Basi** | [Notazione Big-O](lessons/basics/big-o/), [Ricorsione e divide et impera](lessons/basics/recursion/) |
 | **Strutture dati** | Array e stringhe, Hash map e set, Stack e code, Liste concatenate, Alberi, Heap, Grafi |
 | **Schemi risolutivi** | Two pointers, Sliding window, Ricerca binaria, BFS e DFS, Backtracking, Greedy, Programmazione dinamica (1D e 2D) |
 | **Colloquio** | Come affrontare un problema |

@@ -13,7 +13,7 @@ These lessons teach the data structures and problem-solving patterns that come u
 
 | Group | Lessons |
 |---|---|
-| **Basics** | [Big-O notation](lessons/basics/big-o/), Recursion and divide and conquer |
+| **Basics** | [Big-O notation](lessons/basics/big-o/), [Recursion and divide and conquer](lessons/basics/recursion/) |
 | **Data structures** | Arrays and strings, Hash maps and sets, Stacks and queues, Linked lists, Trees, Heaps, Graphs |
 | **Patterns** | Two pointers, Sliding window, Binary search, BFS and DFS, Backtracking, Greedy, Dynamic programming (1D and 2D) |
 | **Interview** | How to approach a problem |
