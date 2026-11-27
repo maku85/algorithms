@@ -213,7 +213,7 @@ function totalDuration(durations: number[]): number {
 console.log(totalDuration([5, 3, 8])); // 16
 ```
 
-**How to recognize it:** an array used as a queue with `shift()` inside a loop. The index trick comes back in the Stacks and queues lesson and in BFS. **Complexity:** O(n) time, O(1) extra space.
+**How to recognize it:** an array used as a queue with `shift()` inside a loop. The index trick comes back in the [Stacks and queues](../../data-structures/stacks-and-queues/) lesson and in BFS. **Complexity:** O(n) time, O(1) extra space.
 
 </details>
 

@@ -213,7 +213,7 @@ function totalDuration(durations: number[]): number {
 console.log(totalDuration([5, 3, 8])); // 16
 ```
 
-**Come riconoscerlo:** un array usato come coda con `shift()` dentro un ciclo. Il trucco dell'indice torna nella lezione su stack e code e nella BFS. **Complessità:** O(n) in tempo, O(1) di spazio in più.
+**Come riconoscerlo:** un array usato come coda con `shift()` dentro un ciclo. Il trucco dell'indice torna nella lezione su [stack e code](../../data-structures/stacks-and-queues/) e nella BFS. **Complessità:** O(n) in tempo, O(1) di spazio in più.
 
 </details>
 
