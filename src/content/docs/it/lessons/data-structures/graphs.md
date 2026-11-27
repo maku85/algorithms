@@ -13,7 +13,7 @@ Un **grafo** è un insieme di **nodi** (detti anche vertici) collegati da **arch
 - **Orientato**: l'arco ha un verso. Seguire qualcuno sui social, "il compito A deve venire prima del compito B".
 - **Pesato**: ogni arco ha un numero. Le distanze su una mappa stradale, i prezzi dei voli.
 
-Molti problemi da colloquio sono grafi travestiti: un labirinto, una rete di computer, le dipendenze tra pacchetti, una scacchiera. Il primo passo è vedere il grafo; il secondo è salvarlo bene. Visitarlo (BFS, DFS) è l'argomento della lezione su BFS e DFS, nel gruppo Schemi risolutivi.
+Molti problemi da colloquio sono grafi travestiti: un labirinto, una rete di computer, le dipendenze tra pacchetti, una scacchiera. Il primo passo è vedere il grafo; il secondo è salvarlo bene. Visitarlo (BFS, DFS) è l'argomento della lezione su [BFS e DFS](../../patterns/bfs-and-dfs/).
 
 ## Esempio minimo
 
@@ -95,7 +95,7 @@ Quando un problema parla di celle, stanze, isole o percorsi su una scacchiera, p
 
 ## Grafi pesati
 
-Con i pesi, salva il peso accanto a ogni vicino: `Map<string, { to: string; weight: number }[]>`. Il cammino minimo in un grafo pesato si trova con l'**algoritmo di Dijkstra**, che usa un [heap](../heaps/) per ripartire sempre dal nodo più vicino non ancora visitato. Nei colloqui per ruoli junior e mid capita di rado, e qui non è trattato; il cammino minimo **senza** pesi è una BFS, spiegata nella lezione su BFS e DFS.
+Con i pesi, salva il peso accanto a ogni vicino: `Map<string, { to: string; weight: number }[]>`. Il cammino minimo in un grafo pesato si trova con l'**algoritmo di Dijkstra**, che usa un [heap](../heaps/) per ripartire sempre dal nodo più vicino non ancora visitato. Nei colloqui per ruoli junior e mid capita di rado, e qui non è trattato; il cammino minimo **senza** pesi è una BFS, spiegata nella lezione su [BFS e DFS](../../patterns/bfs-and-dfs/).
 
 ## Errori comuni
 

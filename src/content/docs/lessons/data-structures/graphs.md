@@ -13,7 +13,7 @@ A **graph** is a set of **nodes** (also called vertices) connected by **edges**.
 - **Directed**: the edge has a direction. Following on social media, "task A must come before task B".
 - **Weighted**: each edge has a number. Distances on a road map, prices of flights.
 
-Many interview problems are graphs in disguise: a maze, a network of computers, dependencies between packages, a chessboard. The first step is to see the graph; the second is to store it well. Visiting it (BFS, DFS) is the subject of the BFS and DFS lesson, in the Patterns group.
+Many interview problems are graphs in disguise: a maze, a network of computers, dependencies between packages, a chessboard. The first step is to see the graph; the second is to store it well. Visiting it (BFS, DFS) is the subject of the [BFS and DFS](../../patterns/bfs-and-dfs/) lesson.
 
 ## Minimal example
 
@@ -95,7 +95,7 @@ When a problem talks about cells, rooms, islands or paths on a board, think "gra
 
 ## Weighted graphs
 
-With weights, store the weight next to each neighbor: `Map<string, { to: string; weight: number }[]>`. The shortest path in a weighted graph is found with **Dijkstra's algorithm**, which uses a [heap](../heaps/) to always continue from the closest node not yet visited. It is rarely asked in interviews for junior and mid roles, and is not covered here; the shortest path **without** weights is a BFS, covered in the BFS and DFS lesson.
+With weights, store the weight next to each neighbor: `Map<string, { to: string; weight: number }[]>`. The shortest path in a weighted graph is found with **Dijkstra's algorithm**, which uses a [heap](../heaps/) to always continue from the closest node not yet visited. It is rarely asked in interviews for junior and mid roles, and is not covered here; the shortest path **without** weights is a BFS, covered in the [BFS and DFS](../../patterns/bfs-and-dfs/) lesson.
 
 ## Common mistakes
 
